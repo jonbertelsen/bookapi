@@ -40,6 +40,7 @@ public class ApplicationConfig {
                     );
                 })
         );
+
         config.bundledPlugins.enableHttpAllowedMethodsOnRoutes();
     }
 
